@@ -72,7 +72,7 @@ export const Layout: React.FC<LayoutProps> = ({
   } = usePwaInstall();
 
   const handleSharePlatform = async () => {
-    const url = window.location.origin;
+    const url = window.location.href.split('?')[0].split('#')[0];
     const shareData = {
       title: 'SIRMA — MRSM Kuantan',
       text: 'Pelantar Rasmi Jawatankuasa Penerbitan Majalah Sintesis (SIRMA), MRSM Kuantan.',
@@ -199,7 +199,7 @@ export const Layout: React.FC<LayoutProps> = ({
           <div className="flex-1 flex flex-col items-center justify-center text-center min-w-0 px-2">
             <div className="flex items-center justify-center gap-2.5 sm:gap-3.5">
               <img
-                src="/logo-mrsm.webp"
+                src="./logo-mrsm.webp"
                 alt="Logo MRSM"
                 className="h-9 sm:h-12 w-auto drop-shadow-md shrink-0"
               />
@@ -323,7 +323,7 @@ export const Layout: React.FC<LayoutProps> = ({
             <div className="bg-gradient-to-br from-[#2C0A3B] to-[#5E1E78] p-4 text-white flex items-center justify-between border-b-2 border-[#F2C12E]">
               <div className="flex items-center gap-3">
                 <img
-                  src="/logo-mrsm.webp"
+                  src="./logo-mrsm.webp"
                   alt="Logo MRSM"
                   className="h-10 w-auto"
                 />

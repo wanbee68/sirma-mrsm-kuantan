@@ -102,7 +102,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
         <div className="max-w-5xl mx-auto px-4 py-5 flex flex-col items-center text-center gap-1.5">
           <div className="flex items-center gap-3">
             <img
-              src="/logo-mrsm.webp"
+              src="./logo-mrsm.webp"
               alt="Logo MRSM"
               className="h-14 w-auto drop-shadow-lg"
             />

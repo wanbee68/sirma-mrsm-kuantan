@@ -706,7 +706,7 @@ export const MeetingMinutesGenerator: React.FC<MeetingMinutesGeneratorProps> = (
               {/* Centered Logo & Official Title */}
               <div className="flex flex-col items-center text-center space-y-1.5">
                 <img
-                  src="/logo-mrsm.webp"
+                  src="./logo-mrsm.webp"
                   alt="Logo MRSM"
                   className="h-16 w-auto"
                 />

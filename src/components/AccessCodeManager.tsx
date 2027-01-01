@@ -109,7 +109,7 @@ export const AccessCodeManager: React.FC<AccessCodeManagerProps> = ({
   };
 
   const handleCopyShareLink = () => {
-    const url = window.location.origin;
+    const url = window.location.href.split('?')[0].split('#')[0];
     const msg = `Pelantar Rasmi SIRMA MRSM Kuantan:\n${url}\n\nSila pilih kategori petugas anda dan masukkan kod akses khas yang diberikan oleh Guru Penasihat.`;
     navigator.clipboard?.writeText(msg);
     setShareCopied(true);

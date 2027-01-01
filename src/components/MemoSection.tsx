@@ -500,7 +500,7 @@ export const MemoSection: React.FC<MemoSectionProps> = ({
             {/* Official Letterhead */}
             <div className="flex items-center gap-4 border-b-2 border-[#431259] pb-4">
               <img
-                src="/logo-mrsm.webp"
+                src="./logo-mrsm.webp"
                 alt="Logo MRSM"
                 className="h-16 w-auto shrink-0"
               />

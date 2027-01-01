@@ -57,7 +57,7 @@ function addFooter(doc: jsPDF) {
   }
 }
 
-export async function generateMemoPdf(memo: MemoRecord, logoUrl = '/logo-mrsm.webp') {
+export async function generateMemoPdf(memo: MemoRecord, logoUrl = './logo-mrsm.webp') {
   const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
   const pageWidth = doc.internal.pageSize.getWidth();
   const marginX = 20;
@@ -245,7 +245,7 @@ export async function generateTasksReportPdf(
   members: Member[],
   reportTitle: string,
   generatedBy: string,
-  logoUrl = '/logo-mrsm.webp'
+  logoUrl = './logo-mrsm.webp'
 ) {
   const doc = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });
   const pageWidth = doc.internal.pageSize.getWidth();
@@ -375,7 +375,7 @@ export async function generateTasksReportPdf(
 
 export async function generateMeetingMinutePdf(
   minute: MeetingMinute,
-  logoUrl = '/logo-mrsm.webp'
+  logoUrl = './logo-mrsm.webp'
 ) {
   const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
   const pageWidth = doc.internal.pageSize.getWidth();
@@ -646,7 +646,7 @@ export async function generateMeetingMinutePdf(
 
 export async function generateArchiveBundlePdf(
   archives: ArchiveReport[],
-  logoUrl = '/logo-mrsm.webp'
+  logoUrl = './logo-mrsm.webp'
 ) {
   const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
   const pageWidth = doc.internal.pageSize.getWidth();
@@ -727,7 +727,7 @@ export async function generateLandscapeTwoWeekCalendarPdf(
   rangeLabel: string,
   tasks: TaskItem[],
   members: Member[],
-  logoUrl = '/logo-mrsm.webp'
+  logoUrl = './logo-mrsm.webp'
 ) {
   const doc = new jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });
   const pageWidth = doc.internal.pageSize.getWidth(); // 297
@@ -839,7 +839,7 @@ export async function generateLandscapeTwoWeekCalendarPdf(
 export async function generateNotesReportPdf(
   notes: NoteItem[],
   generatedBy: string,
-  logoUrl = '/logo-mrsm.webp'
+  logoUrl = './logo-mrsm.webp'
 ) {
   const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
   const pageWidth = doc.internal.pageSize.getWidth();
